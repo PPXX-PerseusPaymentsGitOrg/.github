@@ -1,0 +1,27 @@
+name: User story
+description: The standard template for new work.
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is needed and why. Do not include card data, customer details or secrets.
+      placeholder: "As a [persona], I want [capability], so that [benefit]."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: What QA can see and test without reading the code.
+      placeholder: "- When the user does X, the system does Y"
+    validations:
+      required: true
+  - type: textarea
+    id: release-notes
+    attributes:
+      label: Release notes
+      description: One or two plain sentences for customers or partners. Keep the text below if they will not notice the change.
+      value: Internal change, no customer-facing release note.
+    validations:
+      required: true
